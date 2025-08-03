@@ -1,0 +1,37 @@
+
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+}
+.for input [type="text"] {
+    max-width: 250px;
+    width: 100%;
+    border-radius: 5px;
+    border: solid 0 aliceblue;
+    padding-left: 5px;
+    color: aliceblue;
+    min-height: 30px;
+    outline: none;
+}
+.form h1 {
+    color: aliceblue;
+    font-size: 25px;
+    outline: 3mm;
+}
+.form button {
+    max-width: 250px;
+    width: 100%;
+    min-height: 30px;
+    background-color: orange;
+    border-radius: 5px;
+    font: bold;
+    padding: auto;
+    color: aliceblue;
+    font-size: 20px;
+    transition: transform 0.5s ease;
+    cursor: pointer;
+}

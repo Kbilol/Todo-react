@@ -1,0 +1,77 @@
+
+   .controller {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+}
+
+/* .controller__competed {
+    width: 100px;
+    
+}
+
+.controller__competed label {
+
+    border: solid 1px white;
+    width: 20px;
+    height: 20px;
+    position: relative;
+
+    display: inline-block;
+    border-radius: 30px;
+    
+}
+
+
+
+.controller__competed input:checked + label::before {
+    content: '';
+    width: 15px;
+    height: 3px;
+    border-radius: 30px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: rotate(45deg);
+}
+
+.controller__competed input:checked + label::after {
+    content: '';
+    width: 25px;
+    height: 3px;
+    border-radius: 30px;
+    background-color: white;
+    position: absolute;
+    top: 40%;
+    left: 20%;
+    transform: rotate(135deg);
+}
+
+.controller__competed input {
+    display: none;
+} */ 
+
+
+.controller__manage {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+
+
+.controller__manage svg {
+    cursor: pointer;
+    transition: transform 1s ease;
+}
+
+.controller__manage svg:hover {
+    transform: scale(115%);
+}

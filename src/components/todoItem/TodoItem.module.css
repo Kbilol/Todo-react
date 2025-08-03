@@ -1,0 +1,27 @@
+.item {
+   border-bottom: 1px rgb(109, 107, 107) solid;
+   padding: 15px;
+   width: 100%;
+   min-height: 50px;
+
+   transition: all ease 0.5s;
+
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   gap: 15px;
+}
+
+.item input {
+    border-radius: 30px;
+}
+
+
+.item > div {
+    display: none;
+}
+
+.item:hover > div {
+    display: flex;
+}

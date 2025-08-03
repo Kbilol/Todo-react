@@ -1,0 +1,48 @@
+
+
+.checkbox {
+    width: 100px;
+    
+}
+
+.checkbox label {
+    cursor: pointer;
+    border: solid 1px white;
+    width: 20px;
+    height: 20px;
+    position: relative;
+
+    display: inline-block;
+    border-radius: 30px;
+    
+}
+
+
+
+.checkbox input:checked + label::before {
+    content: '';
+    width: 15px;
+    height: 3px;
+    border-radius: 30px;
+    background-color: orange;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: rotate(45deg);
+}
+
+.checkbox input:checked + label::after {
+    content: '';
+    width: 25px;
+    height: 3px;
+    border-radius: 30px;
+    background-color: orange;
+    position: absolute;
+    top: 40%;
+    left: 20%;
+    transform: rotate(135deg);
+}
+
+.checkbox input {
+    display: none;
+}

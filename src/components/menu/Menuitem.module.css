@@ -1,0 +1,28 @@
+
+
+.menu__item:hover{
+    transition: transform 0.5s ease;
+    cursor: pointer;
+    transform: scale(105%);
+    background-color: rgba(146, 123, 81, 0.482);
+    
+    
+}
+
+.menu__item,
+.menu__item_active{
+    min-width: 180px;
+    width: 100%;
+    text-align: start;
+    border-radius: 10px;
+    display: flex;
+    height: 30px;
+    align-items: center;
+    font-size: 15px;
+    width: 100%;
+    
+}
+.menu__item_active{
+    background-color: orange;
+     
+}
